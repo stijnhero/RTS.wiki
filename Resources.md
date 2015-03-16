@@ -1,0 +1,9 @@
+- Stone
+- Iron
+- Wood
+- Coal
+- Oil
+- Uranium
+- Silver
+- Gold
+- 
