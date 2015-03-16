@@ -1,0 +1,11 @@
+- Townhall
+- Temple -> University
+- Camp -> Barracks
+- Workshop -> Vehicle Factory -> Robot?
+- Farm
+- Wall -> Energy shield
+- Storage room
+- Market
+- Dock
+- Airport
+- Spaceport
