@@ -1,9 +1,2 @@
-- Stone
-- Iron
+- Stone -> Coal -> Iron -> Silver -> Gold -> Uranium
 - Wood
-- Coal
-- Oil
-- Uranium
-- Silver
-- Gold
-- 
